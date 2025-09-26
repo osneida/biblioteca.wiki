@@ -1,0 +1,1 @@
+La presente documentación detalla el análisis de requisitos para el desarrollo de un Sistema de Gestión Bibliotecaria (SIGB) destinado a una universidad. El objetivo principal es establecer una base técnica y funcional sólida que modernice la gestión de la biblioteca, superando las limitaciones de los sistemas manuales o fragmentados.
