@@ -1,1 +1,1 @@
-### Sistema de Gestión Bibliotecaria
+### Sistema de Gestión Bibliotecaria. **SIGEB**
