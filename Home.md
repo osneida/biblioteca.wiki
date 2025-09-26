@@ -2,9 +2,9 @@
 
 
 
+![modulos_2](https://github.com/user-attachments/assets/1985f9c7-164b-4e36-8b3d-5d53e850fa68)
 
 
-![modulos_2](https://github.com/user-attachments/assets/ccc1e95b-2da5-47bd-88c2-2e0d1abacb2b)
 
 
 
