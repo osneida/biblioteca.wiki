@@ -1,0 +1,5 @@
+La aplicación de penalización es un componente crítico de la gestión de la circulación. El sistema debe tener una lógica flexible para este fin.
+
+* El sistema debe calcular y aplicar penalización por la devolución tardía de material que consta de la suspensión de los privilegios de préstamo del usuario equivalente de 3 días por cada día de retardo.
+
+* La penalización será por días hábiles.  
