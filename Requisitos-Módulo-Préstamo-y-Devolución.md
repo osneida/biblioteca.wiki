@@ -13,3 +13,25 @@ Este módulo regula la interacción de los usuarios con el fondo físico y digit
 * Debe permitir a los usuarios reservar material que se encuentra prestado a otra persona, entrando en una lista de espera.
 
 * Se debe enviar correo a los usuarios que tengan préstamo vencido.
+
+
+## Reglas de Préstamo por Rol de Usuario
+
+| Rol de Usuario | Tipo de Material | Límite de Préstamo <br> (Documentos) | Duración del <br> Préstamo | Renovaciones <br> Permitidas |
+| :--- | :--- | :---: | :---: | :---: |
+| **Estudiante** | Libros | 5 | 3 días | 2 |
+| **Estudiante** | Novelas | 2 | 10 días | 2 |
+| **Estudiante** | Periódicos, Revistas | 6 | Interno | 0 |
+| **Profesor** | Libros | 6 | 3 días | 2 |
+| **Profesor** | Novelas | 2 | 15 días | 2 |
+| **Profesor** | Periódicos, Revistas | 6 | Interno | 0 |
+| **Personal Administrativo** | Libros | 5 | 3 días | 2 |
+| **Personal Administrativo** | Novelas | 2 | 10 días | 2 |
+| **Personal Administrativo** | Periódicos, Revistas | 6 | Interno | 0 |
+
+---
+
+### Notas Adicionales sobre el Préstamo
+
+* Los días serán calculados según **días hábiles**.
+* Las renovaciones solo están permitidas si **no hay lista de espera**.
