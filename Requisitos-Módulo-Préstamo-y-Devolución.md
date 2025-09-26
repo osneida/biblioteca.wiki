@@ -2,7 +2,9 @@ Este módulo regula la interacción de los usuarios con el fondo físico y digit
 
 * El sistema debe gestionar de manera eficiente el préstamo y la devolución de material bibliográfico.
 
-* La lógica de préstamo debe ser configurable y dependiente del rol del usuario y del tipo de material. El análisis de datos muestra que las políticas de préstamo son notablemente variadas en la institución,  ya que los límites de cantidad y duración pueden variar según el tipo de usuario (estudiante, profesor, personal administrativo) y el tipo de documento (libro, revista, manual, monografía, video).
+* La lógica de préstamo debe ser configurable y dependiente del rol del usuario y del tipo de material. 
+
+* El límites de cantidad y duración pueden variar según el tipo de usuario (estudiante, profesor, personal administrativo) y el tipo de documento (libro, revista, manual, monografía, video).
 
 * El sistema debe soportar la renovación de préstamos, con un límite configurable de renovaciones por material, y debe incluir una función de renovación automática si el material no ha sido reservado por otro usuario.
 
