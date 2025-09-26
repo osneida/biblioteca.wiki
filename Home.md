@@ -3,7 +3,8 @@
 
 
 
-![modulos_2](https://github.com/user-attachments/assets/682c0c57-10fb-45e6-afcb-95c7ab3605a1)
+
+![modulos_2](https://github.com/user-attachments/assets/ccc1e95b-2da5-47bd-88c2-2e0d1abacb2b)
 
 
 
