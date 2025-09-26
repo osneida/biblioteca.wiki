@@ -35,3 +35,4 @@ Este módulo regula la interacción de los usuarios con el fondo físico y digit
 
 * Los días serán calculados según **días hábiles**.
 * Las renovaciones solo están permitidas si **no hay lista de espera**.
+* **Sólo los Libros y Novelas tendrán préstamos externos, los otros tipos de documentos serán de préstamo interno **.
