@@ -4,8 +4,7 @@
 
 
 
-
-![modulos_2](https://github.com/user-attachments/assets/2a1cbbd1-3750-4512-84e3-0c3ea70ccb2b)
+![modulos_2](https://github.com/user-attachments/assets/de6cd955-ee2d-4b73-8988-5bfc52082dc4)
 
 
 
