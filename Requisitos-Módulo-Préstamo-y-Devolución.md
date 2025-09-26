@@ -17,7 +17,7 @@ Este módulo regula la interacción de los usuarios con el fondo físico y digit
 
 ## Reglas de Préstamo por Rol de Usuario
 
-| Rol de Usuario | Tipo de Material | Límite de Préstamo <br> (Documentos) | Duración del <br> Préstamo | Renovaciones <br> Permitidas |
+| Rol de Usuario | Tipo de Material | Límite de Préstamo <br> (Documentos) | Duración <br> del Préstamo | Renovaciones <br> Permitidas |
 | :--- | :--- | :---: | :---: | :---: |
 | **Estudiante** | Libros | 5 | 3 días | 2 |
 | **Estudiante** | Novelas | 2 | 10 días | 2 |
