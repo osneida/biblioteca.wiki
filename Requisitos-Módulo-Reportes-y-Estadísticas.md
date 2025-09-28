@@ -14,4 +14,4 @@ El sistema debe ser una herramienta de gestión estratégica que proporcione dat
 
   * Historial de préstamos de un usuario específico.
 
-* * Cantidad de ejemplares de cada tipo de recurso.
+  * Cantidad de ejemplares de cada tipo de recurso.
