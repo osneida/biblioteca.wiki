@@ -8,10 +8,10 @@ El sistema debe ser una herramienta de gestión estratégica que proporcione dat
 
 * El personal de la biblioteca debe poder generar reportes sobre:
 
-* * Libros más prestados.
+  * Libros más prestados.
 
-* * Préstamos vencidos.
+  * Préstamos vencidos.
 
-* * Historial de préstamos de un usuario específico.
+  * Historial de préstamos de un usuario específico.
 
 * * Cantidad de ejemplares de cada tipo de recurso.
