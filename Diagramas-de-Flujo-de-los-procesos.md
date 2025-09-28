@@ -17,7 +17,7 @@ Una vez completado el registro, el material se hace visible en el Módulo de Bú
 
 # Préstamo y devolución
 
-**El proceso de préstamo **comienza con la autenticación del usuario a través de su carnet Bibliotecario.
+**El proceso de préstamo** comienza con la autenticación del usuario a través de su carnet Bibliotecario.
 
 El sistema identifica automáticamente el rol del usuario y sus privilegios de préstamo.
 
