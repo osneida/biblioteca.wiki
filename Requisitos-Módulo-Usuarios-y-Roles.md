@@ -5,3 +5,9 @@ La gestión de usuarios debe ser un proceso estructurado para aplicar las polít
 * Debe permitir la configuración de reglas de préstamo y otros permisos específicos para cada categoría de usuario.
 
 * El sistema debe poder gestionar el registro de usuarios externos, incluyendo aquellos que no forman parte de la comunidad universitaria pero necesitan acceso a los servicios de la biblioteca.
+
+* El sistema debe permitir la creación, modificación y eliminación de perfiles de usuario.
+
+* Cada usuario debe tener un rol asignado: estudiante, profesor, personal administrativo o personal de biblioteca.
+
+* El sistema debe permitir asociar a cada usuario con su información académica o laboral (carrera, departamento, entre otros).
