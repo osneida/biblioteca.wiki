@@ -18,4 +18,9 @@ El módulo de catalogación es el corazón del sistema, ya que la calidad de los
 
 * Los ejemplares deben estar en otra tabla con una relación de uno a muchos.
 
-* El sistema debe mostrar el estado de disponibilidad de cada ejemplar (disponible, prestado, en reparación, entre otros).
+* El sistema debe mostrar el estado de disponibilidad de cada ejemplar:
+  * Disponible
+  * Prestado
+  * Reparación
+  * Perdido
+  * Retrasado
