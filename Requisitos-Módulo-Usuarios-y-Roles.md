@@ -11,3 +11,16 @@ La gestión de usuarios debe ser un proceso estructurado para aplicar las polít
 * Cada usuario debe tener un rol asignado: estudiante, profesor, personal administrativo o personal de biblioteca.
 
 * El sistema debe permitir asociar a cada usuario con su información académica o laboral (carrera, departamento, entre otros).
+
+* Permisos mínimos a definir:
+  * view-search-module (Acceso al Módulo de Búsqueda)
+  * manage-loans (Acceso a Préstamos y Devoluciones)
+  * admin-full-access (Acceso total de Administrador/Catalogador)
+
+* Creación de Roles:
+    * Crear los cinco (5) roles requeridos en la base de datos con un seeder:
+    * estudiante
+    * profesor
+    * personal-administrativo
+    * bibliotecario
+    * catalogador
